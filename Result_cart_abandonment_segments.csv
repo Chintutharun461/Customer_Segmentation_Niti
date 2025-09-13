@@ -1,0 +1,6 @@
+segment,rules_applied,size,conv_pot,profitability,overall_score,valid
+High AOV & High Engagement,AOV > 1176.43 & Engagement > 0.622,1222,0.587,0.41,0.449,Yes
+High AOV & Medium Engagement,AOV > 1176.43 & 0.241 < Engagement <= 0.622,1266,0.875,0.885,0.678,Yes
+Low AOV / Low Engagement / Low Profitability,AOV <= 253.79 OR Engagement <= 0.241 OR Profitability <= 0.303,4653,0.766,0.816,0.723,Yes
+Medium AOV & High Engagement,253.79 < AOV <= 1176.43 & Engagement > 0.622,1396,0.699,0.506,0.576,Yes
+Medium AOV & Medium Engagement,253.79 < AOV <= 1176.43 & 0.241 < Engagement <= 0.622,2955,0.478,0.491,0.505,Yes
